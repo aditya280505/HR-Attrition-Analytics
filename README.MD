@@ -77,6 +77,14 @@ Organizations need to know which workforce segments are most at risk of attritio
 | `OverTime` | Whether the employee works overtime |
 | `Attrition` | Whether the employee left |
 
+### Dataset Files
+
+| File | Description |
+|---|---|
+| `WA_Fn-UseC_-HR-Employee-Attrition.csv` | Original IBM HR Analytics dataset as downloaded from the source |
+| `HR_Attrition_Original.csv` | Unmodified working copy of the raw data, kept for reference |
+| `HR_Cleaned.csv` | Cleaned and prepared dataset used for SQL analysis and Power BI |
+
 > **Note:** This is a synthetic dataset created for analytics and research. It does not represent real employee records, so findings are intended for demonstration and learning.
 
 ---
@@ -231,6 +239,8 @@ Of the 237 employees who left, **150 (63.29%) were male** and **87 (36.71%) were
 ```text
 HR-Attrition-Analytics/
 ├── Dataset/
+│   ├── WA_Fn-UseC_-HR-Employee-Attrition.csv
+│   ├── HR_Attrition_Original.csv
 │   └── HR_Cleaned.csv
 ├── Excel/
 │   └── HR_Attrition_Analysis.xlsx
@@ -250,13 +260,13 @@ HR-Attrition-Analytics/
    ```bash
    git clone https://github.com/<your-username>/HR-Attrition-Analytics.git
    ```
-2. Review the cleaned data in `Dataset/` or the workbook in `Excel/`.
-3. Load the dataset into MySQL and run `SQL/HR_Attrition_Analysis.sql`.
+2. Review the raw files and the cleaned `HR_Cleaned.csv` in `Dataset/`, or the workbook in `Excel/`.
+3. Load `HR_Cleaned.csv` into MySQL and run `SQL/HR_Attrition_Analysis.sql`.
 4. Open `PowerBI/HR_Attrition_Dashboard.pbix` in Power BI Desktop and explore using the slicers.
 
 ## Deliverables
 
-- Cleaned HR analytics dataset
+- Original (raw) and cleaned HR analytics datasets
 - Excel-based cleaning and analysis
 - MySQL queries for exploratory analysis
 - Interactive two-page Power BI dashboard
